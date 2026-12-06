@@ -6,7 +6,7 @@ name = "pypi"
 [packages]
 requests = "*"
 flask = "*"
-mindee = "*"
+mindee = "<5"
 veryfi = "*"
 flask-sqlalchemy = "*"
 werkzeug = "*"
@@ -15,7 +15,7 @@ werkzeug = "*"
 black = "*"
 
 [requires]
-python_version = "3.9"
+python_version = "3.12"
 
 [pipenv]
 allow_prereleases = true
