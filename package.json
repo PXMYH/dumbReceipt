@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "description": "Not a Node.js project. This file is here so that Vercel builds with a supported Node.js version: engines.node overrides the Node.js Version of the Vercel project.",
+  "engines": {
+    "node": "26.x"
+  }
+}
